@@ -1,0 +1,26 @@
+{
+  "name": "Mao Sokmean — UX/UI Designer",
+  "short_name": "Mao Sokmean",
+  "description": "Junior UX/UI Designer crafting intuitive mobile and web experiences.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020408",
+  "theme_color": "#020408",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "design"],
+  "lang": "en"
+}
